@@ -69,19 +69,13 @@
       {{- end }}
       
       <description>
-        {{- /* 摘要也提供可見圖片，供不支援 Media RSS 的閱讀器使用。 */ -}}
-        {{- if $img -}}
-            {{- printf "<img src=\"%s\" alt=\"%s\" />" $img .Title | html -}}
-        {{- end -}}
+        {{- /* 預覽圖由 media:content 提供，摘要不額外插入封面。 */ -}}
         {{- .Summary | html -}}
       </description>
       
       {{- if .Site.Params.ShowFullTextinRSS }}
       <content:encoded>
-        {{- /* 內文中也確保有圖片 */ -}}
-        {{- if $img -}}
-            {{- printf "<p><img src=\"%s\" alt=\"%s\" /></p>" $img .Title | html -}}
-        {{- end -}}
+        {{- /* 保留文章原本的圖片與順序，避免封面與內文圖片重複。 */ -}}
         {{- $content | html -}}
       </content:encoded>
       {{- end }}
