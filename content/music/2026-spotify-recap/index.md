@@ -1,6 +1,6 @@
 ---
 title: "2026 Spotify 年度回顧"
-date: 2026-12-04T23:45:00+08:00
+date: 2026-12-05T23:45:00+08:00
 tags: ["音樂","閒聊","Spotify","回顧"]
 cover:
   image: "image_18.jpg"
@@ -45,7 +45,7 @@ cover:
 
 　　老實說我非常懷疑「動漫」到底能不能算一種曲風，比如說 Spotify 將 Official髭男Dism 歸類為動漫，但小丸子《[おどるポンポコリン](https://www.youtube.com/watch?v=OmTJQVnNq5Y)》也是動漫歌曲Ｒ！！！這兩者能算一樣？我讀書少不要騙我.jpg 🫪
 
-　　第二名的華語流行，是被前樂團主唱朋友害到（？）說什麼有個五月天令和 version（？）所以今年難得跑去聽[芒果醬](https://www.youtube.com/watch?v=Q-Y-C_S5HFY)，雖然意外能懂他在說啥就是。電玩音樂則多半是[聖騎士之戰的 OST](https://www.youtube.com/playlist?list=PLN_ISN--vzwKbxrSb8tz56krjWV3F0jbD)，新古典主義原先也看不懂在說啥，點進去才發現是指旋律速金比如說 [Galneryus](https://www.youtube.com/watch?v=_IIJE-n4t8Q)，最後一項視覺系則是 X Japan、Luna sea 和 L’Arc~en~Ciel[^3] 之類的。
+　　第二名的華語流行，是被前樂團主唱朋友害到（？）說什麼有個五月天令和 version（？）所以今年難得跑去聽[芒果醬](https://www.youtube.com/watch?v=Q-Y-C_S5HFY)，雖然意外能懂他在說啥就是。電玩音樂則多半是[聖騎士之戰的 OST](https://www.youtube.com/playlist?list=PLN_ISN--vzwKbxrSb8tz56krjWV3F0jbD)，新古典主義原先也看不懂在說啥，點進去才發現是指旋律速金比如說 [Galneryus](https://www.youtube.com/watch?v=_IIJE-n4t8Q)，最後一項視覺系則是 X Japan、Luna sea 和 L’Arc-en-Ciel[^3] 之類的。
 
 　　等等，另外 95 種也列出來讓我嚴肅學習一下Ｒ，真小氣😡
 
@@ -143,13 +143,17 @@ cover:
 
 　　Spotify 年度回顧，我們 2027 年再見。（還有啊？！）
 
+### 後記２（12/05 02:45 更）
+
+　　有人不點註腳就直接線下吐槽，真的上鉤[^3]了😊🫴
+
 [^1]: 嚴肅改掉文藝復興口頭禪ING，但那篇格友原文我依舊找不到（連誰發的都忘了），只好姜太公引用一下。
 
 [^2]: 這句話本身也是~~抄襲~~仿效，而且也偷用很多次了。
 
 [^3]: 我就在這放個餌等彩虹警察[^4]（aka 我太太）上勾。
 
-[^4]: 彩虹樂團（L'Arc〜en〜Ciel）一直以來都極力否認自己是「視覺系」，他們也多次在公開場合明確拒絕這個標籤，主唱 Hyde 與團員們多次強調，他們是一支單純的「搖滾樂團」，希望大眾把焦點放在音樂創作與演奏技巧上，而不是外表的華麗妝髮。（ＡＩ摘要）
+[^4]: 彩虹樂團（L'Arc-en-Ciel）一直以來都極力否認自己是「視覺系」，他們也多次在公開場合明確拒絕這個標籤，主唱 Hyde 與團員們多次強調，他們是一支單純的「搖滾樂團」，希望大眾把焦點放在音樂創作與演奏技巧上，而不是外表的華麗妝髮。（ＡＩ摘要）
 
 [^5]: 本質上這兩首是同一首歌，只是版本不同，解釋起來有點複雜，有空再細說（大概不會）。
 
