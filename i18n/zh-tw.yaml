@@ -1,0 +1,4 @@
+- id: read_time
+  translation:
+    one: "閱讀時間 1 分鐘"
+    other: "閱讀時間 {{ .Count }} 分鐘"
