@@ -1,16 +1,4 @@
 {{- define "main" }}
-<!-- 隱藏此頁面列表預覽中的所有封面圖、YouTube 影片與內嵌元件 -->
-<style>
-  .post-entry .entry-cover,
-  .post-entry .post-thumbnail,
-  .post-entry img,
-  .post-entry iframe,
-  .post-entry .video-container,
-  .post-entry div[style*="position: relative"] {
-    display: none !important;
-  }
-</style>
-
 <header class="page-header">
   <h1>{{ .Title }}</h1>
 </header>
@@ -32,7 +20,9 @@
       <h2>{{ .Title }}</h2>
     </header>
     <div class="entry-content">
-      <p>{{ .Summary }}</p>
+      {{- /* 摘要只輸出文字，避免嵌入影片及其容器撐開預覽卡片。 */ -}}
+      {{- $summary := .Summary | replaceRE `(?is)<(script|style|iframe|video|audio|object)\b[^>]*>.*?</(script|style|iframe|video|audio|object)\s*>` "" | plainify | htmlUnescape | replaceRE `\s+` " " -}}
+      <p>{{ $summary }}{{ if .Truncated }}…{{ end }}</p>
     </div>
     <footer class="entry-footer">
       {{- partial "post_meta.html" . -}}
