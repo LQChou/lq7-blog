@@ -1,2 +1,5 @@
 <script defer src="/js/external-links.js"></script>
+{{- /* 頁尾由 PaperMod 共用快取，不能在此依個別文章內容決定是否載入。 */ -}}
+{{- $footnotes := resources.Get "js/footnotes.js" | minify | fingerprint }}
+<script defer src="{{ $footnotes.RelPermalink }}" integrity="{{ $footnotes.Data.Integrity }}" crossorigin="anonymous"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "53f0a5137b9e485c9f82173593fcf243"}'></script><!-- End Cloudflare Web Analytics -->

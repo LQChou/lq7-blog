@@ -1,0 +1,122 @@
+/* 由 JavaScript 漸進增強；未載入時仍使用原本的文末註腳連結。 */
+.post-content sup.footnote-inline {
+  vertical-align: baseline;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.footnote-trigger {
+  position: relative;
+  display: inline-block;
+  padding: 0 1px;
+  margin: 0;
+  border: 0;
+  border-radius: 4px;
+  background: var(--code-bg);
+  color: var(--primary);
+  font: inherit;
+  font-size: calc(0.85em - 1pt);
+  letter-spacing: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.footnote-trigger[aria-expanded="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footnote-trigger:focus-visible,
+.footnote-popover :focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.footnote-popover {
+  position: fixed;
+  z-index: 1000;
+  width: min(360px, calc(100vw - 24px));
+  max-height: min(24rem, calc(100vh - 24px));
+  max-height: min(24rem, calc(100dvh - 24px));
+  overflow: auto;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--entry);
+  color: var(--content);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.footnote-popover[hidden] {
+  display: none;
+}
+
+.footnote-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.footnote-popover-title {
+  color: var(--secondary);
+  font-size: 0.85rem;
+}
+
+.footnote-popover-close {
+  flex-shrink: 0;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.footnote-popover-content > * + * {
+  margin-top: 0.7em;
+}
+
+.footnote-popover-content ul,
+.footnote-popover-content ol {
+  padding-inline-start: 1.5em;
+}
+
+.footnote-popover-content a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footnote-popover-content pre {
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+@media (pointer: coarse) {
+  /* 擴大透明點擊區，而不是讓編號本身撐開文字間距。 */
+  .footnote-trigger::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+  }
+
+  .footnote-popover-close {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media print {
+  .footnote-popover {
+    display: none !important;
+  }
+}
