@@ -10,7 +10,7 @@
 </div>
 {{- end }}
 
-{{- $sections := slice "mood" "music" "photo" "reading" "event" "writing" }}
+{{- $sections := slice "chat" "mood" "music" "photo" "reading" "event" "writing" }}
 {{- $pages := where .Site.RegularPages "Section" "in" $sections }}
 
 <div class="post-feed">
